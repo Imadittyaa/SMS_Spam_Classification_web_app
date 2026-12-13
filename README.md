@@ -100,13 +100,15 @@ The application will open automatically in your default browser.
 
 Demonstrates how the application processes a valid SMS/email message and displays its predicted class along with confidence scores.
 
-![Valid Input Prediction](screenshots/valid_input.png)
+<img width="1366" height="768" alt="Screenshot (64)" src="https://github.com/user-attachments/assets/211a886c-bf56-4e28-9b98-bd9dc35dc1df" />
+
 
 ### 2. Invalid Input Handling
 
 Demonstrates how the application handles empty messages, extremely short inputs, and text containing only numbers or symbols.
 
-![Invalid Input Validation](screenshots/invalid_input.png)
+<img width="1366" height="768" alt="Screenshot (65)" src="https://github.com/user-attachments/assets/a7d636dd-4901-4c93-b827-854228ccbb91" />
+
 
 ---
 
